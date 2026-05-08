@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información de Productos - Spartan Security</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+       
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: url('ven.png') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            height: 100%;
+            text-align: center;
+            color: #333;
+            padding: 0;
+        }
+
+  
+        header {
+            width: 100%;
+            background-color: rgba(2, 2, 8, 0.7);
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(15, 15, 26, 0.5);
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            text-align: center;
+        }
+
+       
+        header h1 {
+            color: white;
+        }
+        
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            font-size: 1.4rem;
+            margin: 0 15px;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            padding: 10px 15px;
+            border-radius: 3px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        
+        .cover {
+            width: 100%;
+            padding: 60px 0;
+            text-align: center;
+            color: white;
+            margin-top: 80px; 
+        }
+
+        .cover .logo {
+            width: 300px;
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        
+        .info-container {
+            background-color: rgba(255, 255, 255, 0.9); 
+            width: 80%;
+            max-width: 900px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+            text-align: left;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 30px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+     
+        .price-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .price-box {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            flex-basis: 30%;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .price-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .price-box h3 {
+            font-size: 1.8rem;
+            color: #4e6dff;
+            margin-bottom: 20px;
+        }
+
+        .price-box .price {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .price-box .description {
+            font-size: 1rem;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            background-color: #4e6dff;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            margin-top: 20px;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #3a5fd3;
+        }
+
+       
+        .contact-info {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 40px;
+            width: 80%;
+            max-width: 900px;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            color: #4e6dff;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+       
+        @media (max-width: 768px) {
+            .cover .logo {
+                width: 250px;
+            }
+
+            .price-section {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .price-box {
+                width: 80%;
+                margin-bottom: 20px;
+            }
+
+            .contact-info {
+                width: 90%;
+                margin-bottom: 20px;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .price-box .price {
+                font-size: 1.8rem;
+            }
+
+            .price-box .description {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenidos a Spartan Security</h1>
+        <nav>
+           
+            <a href="informacion.html">Quiénes somos</a>
+            <a href="index.php">Registro de Estudiantes</a>
+            <a href="login.html">Página de Docentes</a>
+            <a href="info emp.html">Nuestros Servicios</a>
+        </nav>
+    </header>
+
+    
+    <div class="cover">
+        <img src="spartan.jpg" alt="Logo Spartan Security" class="logo">
+    </div>
+
+    <div class="contact-info">
+        <h3>¿Cómo Contactarnos?</h3>
+        <p>Nuestro equipo te pondrá a disposición un contacto en caso de que quieras asesoría sobre nuestro servicio, dudas, preguntas, retiro del servicio, quejas o reclamos. Aquí te atenderemos y te daremos la información que necesites:</p>
+        <p><strong>Teléfono:</strong> +57 3104778910</p>
+        <p><strong>Email:</strong> alejodg277@gmail.com - alejoduque2707@gmail.com</p>
+        <p><strong>Horario de atención:</strong> Lunes a Viernes de 9:00 AM a 6:00 PM</p>
+    </div>
+
+    <div class="contact-info">
+        <h3>¿Qué servicios ofrecemos?</h3>
+        <p>Nuestro catálogo ofrece una suscripción para poder usar nuestro servicio de registro de datos. Nuestro equipo te dará 3 tipos de suscripciones que podrás escoger dependiendo de tus necesidades.</p>
+    </div>
+
+   
+    <div class="info-container">
+        <h2>Catálogo de Precios</h2>
+
+        <div class="price-section">
+          
+            <div class="price-box">
+                <h3>Plan Mensual</h3>
+                <div class="price">$300.000 / mes</div>
+                <div class="description">Aquí te ofreceremos nuestro servicio de registro en nuestro plan mensual.</div>
+                <a href="factura.html" class="btn-primary">Contratar Ahora</a>
+            </div>
+
+          
+            <div class="price-box">
+                <h3>Plan Semestral</h3>
+                <div class="price">$1.800.000 / 6 meses</div>
+                <div class="description">Te ofreceremos nuestro servicio con beneficios como mantenimientos cada renovación de suscripción.</div>
+                <a href="factura.html" class="btn-primary">Contratar Ahora</a>
+            </div>
+
+         
+            <div class="price-box">
+                <h3>Plan Anual</h3>
+                <div class="price">$3.500.000 / año</div>
+                <div class="description">Te ofrecemos beneficios adicionales, como 2 mantenimientos al sistema sin costo adicional.</div>
+                <a href="factura.html" class="btn-primary">Contratar Ahora</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

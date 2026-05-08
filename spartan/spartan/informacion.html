@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información de la Empresa</title>
+
+  
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: url('camara.png') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 380vh;
+            text-align: center;
+            flex-direction: column;
+            padding: 20px 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            background-color: rgba(2, 2, 8, 0.582);
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(15, 15, 26, 0.5);
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem; 
+        }
+
+       
+        nav {
+            margin-top: 5px;
+        }
+
+        nav a {
+            color: #fff;
+            font-size: 1.4rem; 
+            margin: 0 15px;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            padding: 10px 15px;
+            border-radius: 3px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color:  4e6df ;
+        }
+
+      
+        .info-container {
+            background-color: rgba(255, 255, 255, 0.9);
+            width: 200%;
+            max-width: 1000px;
+            padding: 20px;
+            padding-top: 80px;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        h2 {
+            font-size: 2.5rem; 
+            color: #333;
+            margin-bottom: 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .info-section {
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        
+        .info-section img {
+            width: 45%;
+            max-width: 400px;
+            margin: 0 auto;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .info-section p {
+            font-size: 1.3rem; 
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+            max-width: 50%;
+        }
+
+      
+        .info-section .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+       
+        .btn-primary {
+            background-color: #4e6dff;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            margin-top: 20px;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #3a5fd3;
+        }
+
+      
+        @media (max-width: 768px) {
+            .info-container {
+                width: 200%;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 2.5rem;
+            }
+
+            nav a {
+                font-size: 1.2rem;
+                margin: 0 10px;
+            }
+
+            .info-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .info-section img {
+                width: 80%;
+                margin: 0 auto;
+            }
+
+            .info-section p {
+                max-width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenidos a Spartan Security</h1>
+        <nav>
+            <a href="informacion.html">quienes somos</a>
+            <a href="index.php">Registro de nuevos usuarios</a>
+            <a href="login.html">reguistro de administradores</a>
+            <a href="info emp.html">Nuestros Servicios</a>
+        </nav>
+    </header>
+
+    <div class="info-container">
+      
+        <div class="info-section">
+            <div class="content">
+                <h2>¿QUIÉNES SOMOS?</h2>
+                <p>Somos un intermediario de distribuidoras de productos de cuidado capilar y belleza a manera de mercado libre como ejemplo de ello.</p>
+            </div>
+            <img src="spartan.jpg" alt="Imagen de Quiénes Somos">
+        </div>
+
+      
+        <div class="info-section">
+            <div class="content">
+                <h2>Misión</h2>
+                <p>Ofrecer seguridad a los colegios del distrito en Bogotá con un sofisticado sistema de seguridad con la mejor tecnología.</p>
+            </div>
+            <img src="rec.png" alt="Misión">
+        </div>
+
+
+        <div class="info-section">
+            <div class="content">
+                <h2>Visión</h2>
+                <p>Ser reconocidos como uno de los mejores proveedores de sistemas de seguridad en la ciudad de Bogotá D.C. y a nivel nacional.</p>
+            </div>
+            <img src="proy.png" alt="Visión">
+        </div>
+        
+    </div>
+
+</body>
+</html>
+
